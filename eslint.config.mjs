@@ -88,6 +88,10 @@ export default eslintTS.config(
         caughtErrors: "none",
       }],
       "@typescript-eslint/non-nullable-type-assertion-style": "off",
+      "@typescript-eslint/restrict-template-expressions": [
+        "error",
+        { allowNumber: true },
+      ],
       "@typescript-eslint/unbound-method": "off",
       "no-console": "warn",
     },

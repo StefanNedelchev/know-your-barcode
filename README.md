@@ -28,7 +28,7 @@ Not a new thing at all, but essential for the app, is the usage of a canvas for 
 
 ## Backend 🔍
 
-The project also includes a simple [Netlify function](https://docs.netlify.com/functions/overview/) which is used for product search from detected barcodes. The function uses [Axios](https://axios-http.com/) and [Cheerio](https://cheerio.js.org/) to scrape information from [barcode.bg](https://barcode.bg/) - a Bulgarian website with huge database of barcodes with a free access (but obviously without an API 😂).
+The project also includes a simple [Netlify function](https://docs.netlify.com/functions/overview/) which is used for product search from detected barcodes. The function uses the native Fetch API and [Cheerio](https://cheerio.js.org/) to scrape information from [barcode.bg](https://barcode.bg/) - a Bulgarian website with huge database of barcodes with a free access (but obviously without an API 😂).
 
 ## Requirements ✅
 
