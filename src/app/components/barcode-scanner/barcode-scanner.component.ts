@@ -55,9 +55,9 @@ export class BarcodeScannerComponent implements OnDestroy {
       if (this._scanInterval) {
         clearInterval(this._scanInterval);
         this._scanInterval = setInterval(
-          () => { this.scanBarcode() },
+          () => { void this.scanBarcode() },
           this._scanIntervalMs,
-        ) as unknown as number;
+        );
       }
     });
   }
@@ -65,16 +65,16 @@ export class BarcodeScannerComponent implements OnDestroy {
   @HostListener('document:visibilitychange')
   protected onVisibilityChange(): void {
     if (document.visibilityState === 'hidden') {
-      this.unlockScreen();
+      void this.unlockScreen();
     } else if (this._scanInterval) {
-      this.lockScreen();
+      void this.lockScreen();
     }
   }
 
   public ngOnDestroy(): void {
     this._windowResizeSubscription?.unsubscribe();
     this._deviceChangeSubscription?.unsubscribe();
-    this.unlockScreen();
+    void this.unlockScreen();
     this.clearScanner();
     this.clearVideoStream();
   }
@@ -144,7 +144,7 @@ export class BarcodeScannerComponent implements OnDestroy {
         }
         this.activeStream.set(stream);
         if (stream) {
-          this.mediaDeviceService.applyAppropriateConstraints(stream);
+          void this.mediaDeviceService.applyAppropriateConstraints(stream);
         }
       });
   }
@@ -217,14 +217,14 @@ export class BarcodeScannerComponent implements OnDestroy {
     this._ctx = this.canvasElement().nativeElement.getContext('2d', { willReadFrequently: true });
 
     this._scanInterval = setInterval(
-      () => { this.scanBarcode() },
+      () => { void this.scanBarcode() },
       this._scanIntervalMs,
-    ) as unknown as number;
+    );
     this.isScanning.set(true);
   }
 
   private stopScan(): void {
     this.resetScanner();
-    this.unlockScreen();
+    void this.unlockScreen();
   }
 }
