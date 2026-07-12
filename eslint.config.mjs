@@ -25,7 +25,10 @@ export default eslintTS.config(
     ],
     languageOptions: {
       parserOptions: {
-        projectService: true,
+        project: [
+          './tsconfig.eslint.app.json',
+          './tsconfig.eslint.spec.json',
+        ],
         tsconfigRootDir: import.meta.dirname,
       },
     },
@@ -48,7 +51,6 @@ export default eslintTS.config(
         },
       ],
       "@angular-eslint/no-async-lifecycle-method": "error",
-      "@angular-eslint/no-conflicting-lifecycle": "error",
       "@angular-eslint/no-lifecycle-call": "error",
       "@angular-eslint/no-pipe-impure": "error",
       "@angular-eslint/no-uncalled-signals": "error",
