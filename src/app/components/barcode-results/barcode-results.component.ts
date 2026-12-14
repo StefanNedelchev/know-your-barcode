@@ -43,7 +43,7 @@ export class BarcodeResultsComponent {
         }
         this._externalWindow.update((w) => w ?? window.open(linkBarcode.url, '_blank'));
       }
-    }, { allowSignalWrites: true });
+    });
   }
 
   public selectBarcode(barcode: BarcodeResultItem): void {

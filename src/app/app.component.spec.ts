@@ -16,12 +16,13 @@ describe('AppComponent', () => {
 
     windowConfirmSpy = spyOn(window, 'confirm').and.returnValue(false);
 
-    swUpdateSpy = {
-      // eslint-disable-next-line @typescript-eslint/no-misused-spread
-      ...jasmine.createSpyObj<SwUpdate>('SwUpdate', ['isEnabled', 'versionUpdates']),
-      versionUpdates: versionUpdates$.asObservable(),
-      isEnabled: false,
-    } as jasmine.SpyObj<SwUpdate>;
+    swUpdateSpy = jasmine.createSpyObj<SwUpdate>(
+      'SwUpdate',
+      ['isEnabled', 'versionUpdates'],
+      {
+        versionUpdates: versionUpdates$.asObservable(),
+        isEnabled: false,
+      });
 
     TestBed.configureTestingModule({
       imports: [
