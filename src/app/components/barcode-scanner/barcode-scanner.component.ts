@@ -1,11 +1,22 @@
 import {
-  ChangeDetectionStrategy, Component, effect, ElementRef, HostListener, input, OnDestroy,
-  output, viewChild, signal,
+  ChangeDetectionStrategy,
+  Component,
+  effect,
+  ElementRef,
+  HostListener,
+  input,
+  OnDestroy,
+  output,
+  viewChild,
+  signal,
 } from '@angular/core';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { ICornerPoint } from 'barcode-detector-api-polyfill';
 import {
-  Subscription, from, fromEvent, of,
+  Subscription,
+  from,
+  fromEvent,
+  of,
 } from 'rxjs';
 import { debounceTime, switchMap } from 'rxjs/operators';
 import { BarcodeScannerResult } from '../../core/models';

@@ -1,6 +1,9 @@
 import { ComponentRef } from '@angular/core';
 import {
-  ComponentFixture, TestBed, fakeAsync, tick,
+  ComponentFixture,
+  TestBed,
+  fakeAsync,
+  tick,
 } from '@angular/core/testing';
 import { of, throwError } from 'rxjs';
 import { ProductSearchDialogComponent } from './product-search-dialog.component';

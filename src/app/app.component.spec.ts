@@ -22,7 +22,8 @@ describe('AppComponent', () => {
       {
         versionUpdates: versionUpdates$.asObservable(),
         isEnabled: false,
-      });
+      },
+    );
 
     TestBed.configureTestingModule({
       imports: [

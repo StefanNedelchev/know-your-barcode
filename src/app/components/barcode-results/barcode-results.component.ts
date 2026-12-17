@@ -1,5 +1,10 @@
 import {
-  ChangeDetectionStrategy, Component, computed, effect, input, signal,
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  effect,
+  input,
+  signal,
 } from '@angular/core';
 import { IDetectedBarcode } from 'barcode-detector-api-polyfill';
 import { BarcodeResultItem, BarcodeScannerResult } from '../../core/models';

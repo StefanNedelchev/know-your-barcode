@@ -2,8 +2,9 @@ import eslintJS from '@eslint/js';
 import eslintTS from 'typescript-eslint';
 import eslintNG from 'angular-eslint';
 import eslintStylistic from '@stylistic/eslint-plugin';
+import { defineConfig } from 'eslint/config';
 
-export default eslintTS.config(
+export default defineConfig(
   {
     files: ['**/*.ts'],
     ignores: ['.node_modules/*'],
@@ -16,7 +17,6 @@ export default eslintTS.config(
       eslintStylistic.configs.customize({
         arrowParens: true,
         braceStyle: '1tbs',
-        flat: true,
         jsx: false,
         quotes: 'single',
         quoteProps: 'as-needed',

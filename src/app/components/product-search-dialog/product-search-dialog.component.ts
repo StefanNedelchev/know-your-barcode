@@ -1,6 +1,14 @@
 import {
-  Component, ChangeDetectionStrategy, effect, signal, input, ElementRef, output,
-  AfterViewInit, computed, viewChild,
+  Component,
+  ChangeDetectionStrategy,
+  effect,
+  signal,
+  input,
+  ElementRef,
+  output,
+  AfterViewInit,
+  computed,
+  viewChild,
 } from '@angular/core';
 import { SpinnerComponent } from '../spinner/spinner.component';
 import { BarcodeResultItem } from '../../core/models';
